@@ -1,0 +1,164 @@
+body {
+    background-color: #0f0f0f !important;
+}
+
+.navbar-brand img {
+    width: 8%;
+    height: 8%;
+}
+
+.navbar-brand {
+    margin: 0% !important;
+    padding: 0% !important;
+    display: inline !important;
+}
+
+.navbar,
+.navbar-expand-lg {
+    background-color: #2D2D2D !important;
+    padding: 0% !important;
+    padding-bottom: 2px;
+}
+
+.btn {
+    font-weight: 800 !important;
+    color: #E63946 !important;
+    border: 1px solid #E63946 !important;
+}
+
+.btn:hover {
+    color: #2D2D2D !important;
+    border: 1px solid #2D2D2D !important;
+    background-color: #E63946 !important;
+}
+
+.sign {
+    font-weight: 800 !important;
+    color: #2D2D2D !important;
+    background-color: #E63946 !important;
+}
+
+.sign:hover {
+    background-color: #2D2D2D !important;
+    color: #E63946 !important;
+    border: 1px solid #E63946 !important;
+}
+
+.nav-link {
+    font-weight: bold !important;
+}
+
+.nav-link:hover {
+    opacity: 0.7;
+}
+
+.navbar-toggler {
+    background-color: #E63946 !important;
+
+}
+
+.video {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+video {
+    height: 500px;
+    border-radius: 10px;
+}
+
+.vid {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.vid .btn {
+    margin-top: 10px;
+}
+
+.now :hover {
+    color: #2D2D2D !important;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-direction: column;
+    margin-left: 5px;
+}
+
+.btn img {
+    height: 30px;
+    width: 30px;
+}
+
+.buttons .btn {
+    border-radius: 50px;
+    background-color: #272727;
+    color: white;
+    border: none !important;
+    height: 48px;
+    width: 48px;
+    display: flex;
+    justify-content: center !important;
+}
+
+a .btn {
+    font-weight: 800 !important;
+    color: #E63946 !important;
+    text-decoration: none;
+    width: 100%;
+}
+
+
+
+/* Order Styling */
+.container-fluid h1 {
+    color: #F4D35E;
+}
+
+.container-fluid p {
+    color: #FFF8E7;
+}
+
+.row img {
+    width: 100%;
+}
+
+.order {
+    background-color: #2D2D2D;
+    border-radius: 10px;
+}
+
+.container h1 {
+    color: #F4D35E !important;
+}
+
+.container h3 {
+    color: #E63946 !important;
+}
+
+.container {
+    color: #FFF8E7;
+}
+
+.add-to-cart {
+    display: flex;
+    justify-content: center;
+}
+
+.add-to-cart .btn {
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+/* Sign in styling */
+
+.col-4 img {
+    width: 30%;
+    height: 30%;
+}
