@@ -1,56 +1,87 @@
+* {
+    cursor: default;
+}
+
 body {
-    background-color: #0f0f0f !important;
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #FFF8E7 !important;
+    color: #333333;
 }
 
 .navbar-brand img {
-    width: 8%;
-    height: 8%;
-}
-
-.navbar-brand {
-    margin: 0% !important;
-    padding: 0% !important;
-    display: inline !important;
+    width: 7%;
+    height: 7%;
 }
 
 .navbar,
 .navbar-expand-lg {
-    background-color: #2D2D2D !important;
-    padding: 0% !important;
-    padding-bottom: 2px;
+    background: #FFFFFF !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #333333;
+    font-weight: 600;
+}
+
+a.active {
+    color: #E63946 !important;
+    /* Tomato Red */
+    border-bottom: 2px solid #FF4D4D !important;
+    padding-bottom: 5px;
 }
 
 .btn {
-    font-weight: 800 !important;
-    color: #E63946 !important;
-    border: 1px solid #E63946 !important;
+    background: #E63946 !important;
+    /* Tomato Red */
+    color: #ff914d !important;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold !important;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
 .btn:hover {
-    color: #2D2D2D !important;
-    border: 1px solid #2D2D2D !important;
-    background-color: #E63946 !important;
+    /* /* color: #2D2D2D !important; */
+    /* border: 1px solid #E63946!important; */
+    background: #FF914D !important;
+    color: #E63946 !important;
 }
 
 .sign {
-    font-weight: 800 !important;
-    color: #2D2D2D !important;
-    background-color: #E63946 !important;
+    background: #FF914D !important;
+    /* Tomato Red */
+    color: #E63946 !important;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold !important;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
 .sign:hover {
-    background-color: #2D2D2D !important;
-    color: #E63946 !important;
-    border: 1px solid #E63946 !important;
+    /* background-color: #2D2D2D !important;
+    /* color: #E63946 !important; */
+    /* border: 1px solid #FF914D !important; */
+    color: #ff914d !important;
+    background: #E63946 !important;
 }
 
+/* 
 .nav-link {
     font-weight: bold !important;
 }
 
 .nav-link:hover {
     opacity: 0.7;
-}
+} */
 
 .navbar-toggler {
     background-color: #E63946 !important;
@@ -66,21 +97,28 @@ body {
 video {
     height: 500px;
     border-radius: 10px;
+
 }
 
 .vid {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
 
 .vid .btn {
-    margin-top: 10px;
+    margin-top: 5px;
+    color: #FF914D !important;
 }
 
-.now :hover {
-    color: #2D2D2D !important;
+/* .now {
+    color: #FF914D !important;
+} */
+
+.vid .btn:hover {
+    color: #E63946 !important;
 }
 
 .buttons {
@@ -91,15 +129,24 @@ video {
     margin-left: 5px;
 }
 
+.buttons div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #666666;
+    font-size: 0.95rem;
+}
+
 .btn img {
     height: 30px;
     width: 30px;
 }
 
+
 .buttons .btn {
     border-radius: 50px;
-    background-color: #272727;
-    color: white;
+    /* background-color: #272727; */
+    color: #FFD93D !important;
     border: none !important;
     height: 48px;
     width: 48px;
@@ -109,12 +156,31 @@ video {
 
 a .btn {
     font-weight: 800 !important;
-    color: #E63946 !important;
     text-decoration: none;
     width: 100%;
 }
 
+h3.mb-3 {
+    font-weight: 400 !important;
+    color: #848484;
+}
 
+h3~span {
+
+    font-size: 13px;
+    margin: 3px;
+}
+
+h3~span:hover {
+    color: #FF4D4D;
+}
+
+.credits p {
+    color: #FFD93D;
+    background-color: #E63946;
+    margin: 0%;
+    padding: 5px;
+}
 
 /* Order Styling */
 .container-fluid h1 {
@@ -122,16 +188,18 @@ a .btn {
 }
 
 .container-fluid p {
-    color: #FFF8E7;
+    color: #333333;
 }
 
 .row img {
     width: 100%;
+    border-radius: 10px;
 }
 
 .order {
-    background-color: #2D2D2D;
+    background-color: white;
     border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
 .container h1 {
@@ -143,7 +211,7 @@ a .btn {
 }
 
 .container {
-    color: #FFF8E7;
+    color: #333333 !important;
 }
 
 .add-to-cart {
@@ -154,11 +222,86 @@ a .btn {
 .add-to-cart .btn {
     padding-left: 50px;
     padding-right: 50px;
+
 }
 
 /* Sign in styling */
+.sign-form {
+    background-color: white;
+}
 
 .col-4 img {
     width: 30%;
     height: 30%;
+}
+
+/* About Styling */
+
+.col-10 img {
+    width: 30%;
+    height: 30%;
+}
+
+.col-10 p {
+    color: #333333;
+    font-size: 18px;
+}
+
+.col-10 p span {
+    color: #FF4D4D;
+}
+
+/* Menu Styling */
+.btn-primary {
+    background: #FF4D4D;
+    /* Tomato Red */
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #FF914D;
+    /* Tangerine Orange */
+}
+
+/* Food Card */
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    width: 280px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 120px;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+}
+
+.card p {
+    color: #666666;
+    font-size: 0.95rem;
+}
+
+.offer {
+    background: #FFD93D;
+    /* Bright Yellow */
+    color: #333;
+    padding: 5px 10px;
+    display: inline-block;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-weight: bold;
 }
